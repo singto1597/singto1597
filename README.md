@@ -6,9 +6,9 @@ Student
 
 IoT & Embedded Systems Enthusiast | C++ & Python
 
-I'm Grade 9 in Phiriyalai School Phare Thailand
+I'm Grade 10 in Phiriyalai School Phare Thailand
 
-A student selected for the 1st Computer Science Camp of the Thailand Olympiad in Informatics (TOI).
+A student selected for the 2st Computer Science Camp of the POSN Chiang Mai University.
 
 * 🌍  I'm based in Phare Thailand
 * ✉️  You can contact me at [singto1597@gmail.com](mailto:singto1597@gmail.com)
