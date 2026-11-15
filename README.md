@@ -1,30 +1,70 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Phatthanaphon Sutham
-=============================================================================================================================================
+# Hi, I'm Phatthanaphon Sutham (Singto) 👋
 
-Student
--------
+Grade 10 student at **Piriyalai School Phrae** (SMTE Gen 20 · M.4/1), building and running school and classroom platforms in production.
 
-IoT & Embedded Systems Enthusiast | C++ & Python
+- 🎓 **POSN Computer** — Camp 2 at Chiang Mai University; Camp 1 qualifier (14/80, Yupparaj Wittayalai)
+- 🛠️ **Full-stack & DevOps** — FastAPI, Vue 3, PostgreSQL, Redis, Docker Swarm, Traefik
+- 🐧 **Linux daily driver** — Fedora Workstation (GNOME) on a ThinkPad T480s
+- 🔌 **IoT & hardware** — ESP32/Arduino, robotics, solar power
 
-I'm Grade 10 in Phiriyalai School Phare Thailand
+---
 
-A student selected for the 2st Computer Science Camp of the POSN Chiang Mai University.
+## 🚀 Featured Projects
 
-* 🌍  I'm based in Phare Thailand
-* ✉️  You can contact me at [singto1597@gmail.com](mailto:singto1597@gmail.com)
-* 🧠  I'm currently learning C++ and Python Ai Developer
+### 🗣️ PIRIvoice — student feedback platform
+Issue reporting, suggestions and voting for Piriyalai School Phrae, co-developed with a teacher at the school.
+**Stack:** Vue 3, Tailwind CSS, FastAPI (`asyncpg`), PostgreSQL, Redis, ARQ, Docker Swarm, Traefik
+→ [singto1597/pirivoice](https://github.com/singto1597/pirivoice)
 
-<p align="left">
-<a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" alt="C++" title="C++" width="36" height="36" /></a><a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" alt="C" title="C" width="36" height="36" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" title="Git" width="36" height="36" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" alt="Python" title="Python" width="36" height="36" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a><a href="https://www.sublimetext.com/index2" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sublimetext-colored.svg" alt="Sublime Text" title="Sublime Text" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" alt="HTML5" title="HTML5" width="36" height="36" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" alt="CSS3" title="CSS3" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" alt="JavaScript" title="JavaScript" width="36" height="36" /></a><a href="https://www.adobe.com/uk/products/premiere.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/premierepro-colored-dark.svg" alt="Premiere Pro" title="Premiere Pro" width="36" height="36" /></a><a href="https://www.adobe.com/uk/products/aftereffects.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/aftereffects-colored-dark.svg" alt="After Effects" title="After Effects" width="36" height="36" /></a><a href="https://www.adobe.com/uk/products/photoshop.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/photoshop-colored-dark.svg" alt="Photoshop" title="Photoshop" width="36" height="36" /></a><a href="https://store.arduino.cc/?gclid=Cj0KCQjw2eilBhCCARIsAG0Pf8uueBifykWcsSS4LPESeGQfxGVKJYnzV7bz471XfknQJy_1VINVWM8aAkLtEALw_wcB" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/arduino-colored.svg" alt="Arduino" title="Arduino" width="36" height="36" /></a><a href="https://www.linux.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg" alt="Linux" title="Linux" width="36" height="36" /></a><a href="https://ubuntu.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/ubuntu-colored.svg" alt="Ubuntu" title="Ubuntu" width="36" height="36" /></a>
-</p>
+### 🏫 SyncRoom — classroom management platform
+Task tracking, pair accounts, duty rosters, Discord notifications and Google Sheets-synced class finances for M.4/1 SMTE.
+**Stack:** FastAPI, Vue 3, PostgreSQL, Redis, Discord bot, Docker Swarm
+→ [singto1597/classroom-management](https://github.com/singto1597/classroom-management) · [class.singto1597.xyz](https://class.singto1597.xyz)
 
-### Socials
+### 🟢 Green Cheer Stand — event seating app
+Seat and color-code layout for the green cheer stand, with song timelines, seat search and printable badges.
+**Stack:** JavaScript, HTML/CSS, Cloudflare Workers, nginx, Docker
+→ [singto1597/piriyalai-green-cheer-stand](https://github.com/singto1597/piriyalai-green-cheer-stand) · [stand-green.singto1597.xyz](https://stand-green.singto1597.xyz)
 
-<p align="left"> <a href="https://www.youtube.com/@PhatthanaphonSutham" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/youtube-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/youtube.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/youtube.svg" width="32" height="32" alt="YouTube" title="YouTube" /> </picture> </a> <a href="https://www.github.com/singto1597" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a> <a href="https://discord.com/users/phatthanaps#6078" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" width="32" height="32" alt="Discord" title="Discord" /> </picture> </a> <a href="https://www.facebook.com/songsing.toy" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" width="32" height="32" alt="Facebook" title="Facebook" /> </picture> </a></p>
-### Badges
+### ⚙️ CMS Grader operations
+Installation and maintenance notes for the school's Contest Management System grader on Ubuntu Server.
+→ [singto1597/cms-install-guide](https://github.com/singto1597/cms-install-guide)
 
-<b>My GitHub Stats</b>
+### 🦐 IoT & hardware
+- [shrimp-farming-iot](https://github.com/singto1597/shrimp-farming-iot) — ESP32 monitoring and control for temperature, water quality and feeding
+- [smart-home-monitor](https://github.com/singto1597/smart-home-monitor) — ESP32 + ESP32-CAM with Home Assistant
+- [piriyalai-robot](https://github.com/singto1597/piriyalai-robot) — Arduino line-following and maze robots
+- [synclight-robobloq-linux](https://github.com/singto1597/synclight-robobloq-linux) — unofficial Linux driver for Robobloq SyncLight
 
-<a href="http://www.github.com/singto1597"><img src="https://github-readme-streak-stats.herokuapp.com/?user=singto1597&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
+---
 
-<a href="https://github.com/singto1597" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=singto1597&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+## 🧰 Tech Stack
+
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | C++, Python, JavaScript / TypeScript, SQL, Fish shell |
+| **Backend & Data** | FastAPI, asyncpg, PostgreSQL, Redis, ARQ |
+| **Frontend** | Vue 3, Tailwind CSS, HTML5 / CSS3 |
+| **DevOps & Cloud** | Docker Swarm, Traefik, Cloudflare (DNS / Workers), Tailscale, systemd, Git |
+| **Homelab** | Dell PowerEdge T620, MikroTik hAP lite, TP-Link Omada ES216G, Raspberry Pi 3B |
+| **OS & Tools** | Fedora Workstation (GNOME), Fish shell, VS Code, Kdenlive, REAPER |
+| **Hardware** | ESP32 / Arduino, Robobloq SyncLight, PLC ladder logic, LiFePO4, solar power |
+
+---
+
+## 🏆 Competitive Programming & Awards
+
+- Solving data structures and algorithms on **CSES**, **Codeforces**, **AtCoder**, **Programming.in.th** and **Codecube**
+- **POSN Computer** — Camp 2 (Chiang Mai University); Camp 1 qualifier (Yupparaj Wittayalai, 14/80)
+- **46ict** computer competition representative (Phuket)
+- **Maejo Phrae Robot Challenge 2025** — 2nd Runner-up
+- **Thailand STEM Project Competition 2025** — Outstanding Creativity Award
+
+---
+
+## 🌐 Connect
+
+- 🌍 Website: [www.singto1597.xyz](https://www.singto1597.xyz)
+- 📷 Instagram: [@xphat.z](https://www.instagram.com/xphat.z/)
+- 📘 Facebook: [songsing.toy](https://www.facebook.com/songsing.toy)
+- ▶️ YouTube: [@PhatthanaphonSutham](https://www.youtube.com/@PhatthanaphonSutham)
